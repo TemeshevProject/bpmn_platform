@@ -38,7 +38,7 @@ if (isProduction) {
   });
 }
 
-const server = app.listen(port, () => {
+const server = app.listen(port, '0.0.0.0', () => {
   console.log(`BPMN platform server: http://localhost:${port}`);
   if (isProduction) {
     console.log('Serving client from client/dist');
