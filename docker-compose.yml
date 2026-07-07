@@ -1,0 +1,18 @@
+services:
+  platform:
+    build: .
+    ports:
+      - "3001:3001"
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
+    depends_on:
+      - camunda
+    restart: unless-stopped
+
+  camunda:
+    image: camunda/camunda-bpm-platform:7.21.0
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

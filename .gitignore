@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+downloaded_project/
+.env
+.env.local
+*.log
+.DS_Store
+Thumbs.db
+server/.tmp-*
+server/.tmp-*/
